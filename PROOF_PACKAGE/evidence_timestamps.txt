@@ -1,0 +1,36 @@
+=== FILE TIMESTAMPS ===
+2025-11-13 12:58 ../src/frontend/src/components/Home/About/AboutHero.tsx
+2025-11-13 12:58 ../src/frontend/src/components/Home/About/GallerySection.tsx
+2025-11-13 12:58 ../src/frontend/src/components/Home/About/PromoSection.tsx
+2025-11-13 12:58 ../src/frontend/src/components/Home/About/ReadinessSection.tsx
+2025-11-13 12:58 ../src/frontend/src/components/Home/About/ValuesSection.tsx
+2025-11-13 12:58 ../src/frontend/src/components/Home/About/index.tsx
+2025-11-13 12:58 ../src/frontend/src/components/Home/Auth/ForgotPassword.tsx
+2025-11-13 12:58 ../src/frontend/src/components/Home/Auth/Login.tsx
+2025-11-13 12:58 ../src/frontend/src/components/Home/Auth/Signup.tsx
+2025-11-13 12:58 ../src/frontend/src/components/Home/CTASection.tsx
+2025-11-13 12:58 ../src/frontend/src/components/Home/ContactUs/ContactUs.tsx
+2025-11-13 12:58 ../src/frontend/src/components/Home/ContactUs/index.tsx
+2025-11-13 12:58 ../src/frontend/src/components/Home/DynamicAnnouncementBanner.tsx
+2025-11-13 12:58 ../src/frontend/src/components/Home/Footer.tsx
+2025-11-13 12:58 ../src/frontend/src/components/Home/LandingPage/FaqSection.tsx
+2025-11-13 12:58 ../src/frontend/src/components/Home/LandingPage/FeaturesSection.tsx
+2025-11-13 12:58 ../src/frontend/src/components/Home/LandingPage/HeroSection.tsx
+2025-11-13 12:58 ../src/frontend/src/components/Home/LandingPage/PartnerCarousel.tsx
+2025-11-13 12:58 ../src/frontend/src/components/Home/LandingPage/WhySection.tsx
+2025-11-13 12:58 ../src/frontend/src/components/Home/LandingPage/index.tsx
+2025-11-13 12:58 ../src/frontend/src/components/Home/Navbar.tsx
+2025-11-13 12:58 ../src/frontend/src/components/Home/PartnersSection.tsx
+2025-11-13 12:58 ../src/frontend/src/components/Home/PlaygroundPage/Playground.tsx
+2025-11-13 12:58 ../src/frontend/src/components/Home/PlaygroundPage/index.tsx
+2025-11-13 12:58 ../src/frontend/src/components/Home/PrivacyPage/Privacy.tsx
+2025-11-13 12:58 ../src/frontend/src/components/Home/PrivacyPage/index.tsx
+2025-11-13 12:58 ../src/frontend/src/components/Home/PromoVideoSection.tsx
+2025-11-13 12:58 ../src/frontend/src/components/Home/TermsOfUsePage/Terms.tsx
+2025-11-13 12:58 ../src/frontend/src/components/Home/TermsOfUsePage/index.tsx
+2025-11-13 12:58 ../src/frontend/src/components/Home/TestimonialSection.tsx
+
+=== EDUSCALE FILE TIMESTAMPS ===
+2025-11-13 12:58 ../src/frontend/src/pages/Analytics.tsx
+2025-11-13 12:58 ../src/frontend/src/pages/Compare.tsx
+2025-11-13 12:58 ../src/frontend/src/pages/Overview.tsx

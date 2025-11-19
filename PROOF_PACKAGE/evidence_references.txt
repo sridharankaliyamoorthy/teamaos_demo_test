@@ -1,0 +1,55 @@
+=== CZECHFABRIC REFERENCES ===
+../src/frontend/index.html:    <title>CzechFabric - Intelligence Layer for Czechia</title>
+../src/frontend/index.html:    <script defer data-domain="czechfabric.cz"
+../src/frontend/src/theme.tsx:      main: "#5BA599",       // CzechFabric green
+../src/frontend/src/components/Home/Navbar.tsx:import logo from "/assets/images/logos/czfb_logo.svg";
+../src/frontend/src/components/Home/Navbar.tsx:                            alt="CzechFabric Logo"
+../src/frontend/src/components/Home/Navbar.tsx:                            CzechFabric
+../src/frontend/src/components/Home/CTASection.tsx:          Join the CzechFabric Early Access Pilot
+../src/frontend/src/components/Home/CTASection.tsx:            No spam. Just focused updates and early access to CzechFabric tools.
+../src/frontend/src/components/Home/PartnersSection.tsx:                        CzechFabric collaborates with leading government, academic, and technology organizations
+../src/frontend/src/components/Home/TermsOfUsePage/Terms.tsx:                            "Welcome to CzechFabric! These Terms of Service ('Terms') govern your access to and use of our website, services, and applications (collectively, the 'Service')."}
+../src/frontend/src/components/Home/TermsOfUsePage/Terms.tsx:                            "Our API is provided for developers to build applications that interact with CzechFabric. You may not use our API in a manner that exceeds reasonable request volume or constitutes excessive or abusive usage."}
+../src/frontend/src/components/Home/TermsOfUsePage/Terms.tsx:                            "If you have any questions about these Terms, please contact us at legal@czechfabric.cz."}
+../src/frontend/src/components/Home/DynamicAnnouncementBanner.tsx:// const STORAGE_KEY = "czechfabric_dismissed_announcements";
+../src/frontend/src/components/Home/DynamicAnnouncementBanner.tsx:const STORAGE_KEY = "czechfabric_dismissed_announcements";
+../src/frontend/src/components/Home/Auth/Login.tsx:import Logo from "/assets/images/logos/czfb_logo.svg";
+../src/frontend/src/components/Home/Auth/Login.tsx:              {getTranslation("login_subtitle") || "Sign in to access your CzechFabric dashboard"}
+../src/frontend/src/components/Home/Auth/Signup.tsx:import Logo from "/assets/images/logos/czfb_logo.svg";
+../src/frontend/src/components/Home/Auth/Signup.tsx:              {getTranslation("signup_subtitle") || "Get started with CzechFabric in minutes"}
+../src/frontend/src/components/Home/PromoVideoSection.tsx:                        {getTranslation("promo_video_title") || "Watch CzechFabric in Action"}
+../src/frontend/src/components/Home/PromoVideoSection.tsx:                    title="CzechFabric Demo Video"
+../src/frontend/src/components/Home/About/ValuesSection.tsx:                        {getTranslation("values.title") || "What Drives CzechFabric"}
+../src/frontend/src/components/Home/About/ValuesSection.tsx:                            "We believe in building infrastructure that empowers people, respects privacy, and fuels innovation. CzechFabric is not just a platform, it's a commitment to a more intelligent and open digital society."}
+../src/frontend/src/components/Home/About/GallerySection.tsx:                            "From fragmented data to unified intelligence: the CzechFabric journey"}
+../src/frontend/src/components/Home/About/GallerySection.tsx:                                "CzechFabric was born from a simple but powerful question: what if every Czech service—from metro schedules to medical registries—could speak one intelligent language? We built the Model Context Protocol (MCP) to bridge the gap between fragmented APIs and modern AI assistants."}
+../src/frontend/src/components/Home/About/GallerySection.tsx:                                "Today, CzechFabric serves as the connective tissue of the nation's digital ecosystem, enabling LLMs, apps, and automations to tap into public infrastructure through a unified, privacy-first context layer."}
+../src/frontend/src/components/Home/About/AboutHero.tsx:                        {getTranslation("about.hero.subtitle") || "About CzechFabric"}
+../src/frontend/src/components/Home/About/AboutHero.tsx:                            "CzechFabric unifies fragmented Czech APIs into one context-aware foundation for AI assistants, apps, and workflows."}
+../src/frontend/src/components/Home/About/ReadinessSection.tsx:                            "CzechFabric is ready to unify Czechia's digital future — one API at a time"}
+../src/frontend/src/components/Home/About/PromoSection.tsx:                                "From metro departures to national identity verification, CzechFabric turns Czech APIs into one secure, AI ready interface ready for assistants, apps, and civic innovations."}
+../src/frontend/src/components/Home/Footer.tsx:                                "CzechFabric is the intelligence layer for public services in Czechia. It connects transport, government, and national APIs into one unified, AI ready system."}
+../src/frontend/src/components/Home/Footer.tsx:                                <Link href="mailto:support@czechfabric.cz"
+../src/frontend/src/components/Home/Footer.tsx:                                      _hover={{color: accentColor}}>support@czechfabric.cz</Link>
+../src/frontend/src/components/Home/Footer.tsx:                                        href={`https://github.com/czechfabric/${resource === 'github' ? '' : `czechfabric_${resource}`}`}
+../src/frontend/src/components/Home/Footer.tsx:                        © 2025 CzechFabric. All rights reserved.
+../src/frontend/src/components/Home/TestimonialSection.tsx:        text: "Using CzechFabric tools cut our integration time in half.",
+../src/frontend/src/components/Home/ContactUs/ContactUs.tsx:                                    Have questions about CzechFabric or want to learn more about our API?
+../src/frontend/src/components/Home/ContactUs/ContactUs.tsx:                                        <Text>support@czechfabric.cz</Text>
+../src/frontend/src/components/Home/LandingPage/index.tsx:                        link: "https://czechfabric.cz"
+../src/frontend/src/components/Home/LandingPage/FaqSection.tsx:                  "Whether you're building a chatbot, an AI assistant, or a civic dashboard—CzechFabric gives you normalized APIs, intelligent context, and plug-and-play integration across the Czech digital stack."}
+../src/frontend/src/components/Home/LandingPage/FaqSection.tsx:                        (item === 1 ? "How does CzechFabric unify different APIs?" :
+../src/frontend/src/components/Home/LandingPage/FaqSection.tsx:                         "What makes CzechFabric different?")}
+../src/frontend/src/components/Home/LandingPage/FaqSection.tsx:                          "Absolutely. CzechFabric provides official SDKs in <strong>Python</strong> and <strong>JavaScript</strong> that let you easily connect to our MCP server, authorize users, call tools, and handle responses."}
+../src/frontend/src/components/Home/LandingPage/FaqSection.tsx:                          (item === 1 ? "CzechFabric uses the MCP (Model Context Protocol) to turn fragmented Czech APIs into clean, AI-ready tools with consistent structure and context." :
+../src/frontend/src/components/Home/LandingPage/FaqSection.tsx:                           "CzechFabric combines API unification with privacy-first design and local-first operation for civic applications.")}
+../src/frontend/src/components/Home/LandingPage/HeroSection.tsx:                                "CzechFabric transforms fragmented public services like PID, i.e open government data into a unified, intelligent API layer designed for assistants, apps, and automated workflows."}
+../src/frontend/src/components/Home/LandingPage/WhySection.tsx:              {getTranslation("why.title") || "Why CzechFabric is Built for Modern Civic AI"}
+../src/frontend/src/components/Home/PlaygroundPage/Playground.tsx:                        {getTranslation("playground.subtitle") || "Experiment with CzechFabric's API tools in a safe sandbox environment"}
+../src/frontend/src/components/Home/PlaygroundPage/Playground.tsx:                        link: "https://czechfabric.cz"
+../src/frontend/src/components/Home/PlaygroundPage/Playground.tsx:                                            to get started with the CzechFabric API.
+../src/frontend/src/components/Common/CookieBanner.tsx:    //         script.setAttribute("data-domain", "czechfabric.cz");
+=== EDUSCALE REFERENCES ===
+../src/frontend/src/pages/Overview.tsx:          EduScale Overview
+../src/frontend/src/pages/Analytics.tsx:    a.download = `eduscale-analytics-${new Date().toISOString().split("T")[0]}.json`;
+../src/frontend/src/pages/Analytics.tsx:    a.download = `eduscale-trends-${trends.metric}-${new Date().toISOString().split("T")[0]}.csv`;

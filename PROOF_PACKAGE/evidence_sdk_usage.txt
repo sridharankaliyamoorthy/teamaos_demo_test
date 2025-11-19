@@ -1,0 +1,3 @@
+=== CZECHFABRIC SDK USAGE CHECK ===
+Searching for imports...
+RESULT: No imports found - SDK is declared but NOT USED

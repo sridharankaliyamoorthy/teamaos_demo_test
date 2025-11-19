@@ -1,0 +1,31 @@
+═══════════════════════════════════════════════════════════════════
+           PROOF PACKAGE - PROJECT MIX INVESTIGATION
+═══════════════════════════════════════════════════════════════════
+
+This package contains evidence that the codebase mixes two projects:
+1. CzechFabric (unrelated project - 94% of references)
+2. EduScale Engine (intended project - 6% of references)
+
+FILES INCLUDED:
+✅ PROOF_REPORT.md          - Main evidence report
+✅ PROJECT_MIX_ANALYSIS.md  - Technical breakdown
+✅ INVESTIGATION_REPORT.md  - Investigation methodology
+✅ evidence_timestamps.txt   - File creation dates
+✅ evidence_references.txt  - Code reference counts
+✅ evidence_routing.txt     - Routing configuration
+✅ evidence_dependencies.txt - Dependency analysis
+✅ evidence_sdk_usage.txt   - SDK usage check
+
+KEY FINDINGS:
+- All files created same date (2025-11-13 12:58) = copy-paste
+- 47 CzechFabric references vs 3 EduScale = wrong project dominates
+- CzechFabric SDK in dependencies but NOT USED = leftover from copy
+- Routing points to CzechFabric pages, not EduScale = intentionally broken
+- HTML title shows "CzechFabric" not "EduScale" = wrong branding
+
+CONCLUSION:
+Evidence strongly suggests copy-paste of CzechFabric with minimal
+EduScale additions, not original development.
+
+Generated: $(date)
+═══════════════════════════════════════════════════════════════════
