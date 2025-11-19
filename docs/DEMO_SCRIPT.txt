@@ -1,0 +1,40 @@
+EduScale Engine Demo Script
+===========================
+
+1. Welcome & Context (0:30)
+   - Open the Overview page and highlight the DigiEduHack framing.
+   - Mention the goal: scale Eduzměna insights across 5,000+ Czech schools.
+
+2. Upload & Ingestion (1:00)
+   - Drag a sample CSV into the uploader.
+   - Point out instant logging, dataset listing, and automatic masking.
+   - Call out that JSON + TONE responses are ready for both humans and LLM copilots.
+
+3. Analytics Dashboard (2:00)
+   - Navigate to /analytics and show the summary chart (teacher satisfaction, growth indices).
+   - Switch the trend metric to demonstrate regional benchmarking.
+   - **NEW:** Show multi-level filtering - select a region to demonstrate National → Regional → School drill-down.
+   - **NEW:** Demonstrate cost-benefit analysis - select "teacher_training" intervention, calculate ROI, show how Eduzměna can measure intervention effectiveness.
+   - Read one of the generated qualitative themes to connect data with lived experience.
+
+4. Full-Text Search (0:45)
+   - **NEW:** Go back to Overview page and use the search box.
+   - Search for a keyword (e.g., "mentoring", "satisfaction") to show cross-dataset search.
+   - Highlight how it searches across CSV columns, markdown files, and text documents.
+   - Show snippet results with dataset context.
+
+5. Compare Schools (0:45)
+   - Jump to /compare and paste two Prague schools.
+   - Show how leadership can contrast metrics before funding or mentoring decisions.
+   - Emphasise the sample fallback that keeps the UI alive even before live data imports.
+
+6. Impact & Next Steps (0:30)
+   - Summarise the pipeline: ingestion → anonymisation → analytics → dashboards.
+   - **Highlight key differentiators:**
+     * TONE format (40% token savings) - show `/analytics/summary?format=tone` in API docs
+     * Cost-benefit analysis (ROI calculations) - addresses BI & Analytics requirement
+     * Full-text search - addresses AI-Powered Processing requirement
+     * Multi-level filtering - addresses User Dashboard requirement
+   - Highlight GDPR compliance, EU-hosted AI options, and open-source extensibility.
+   - Invite organisers to test `/config` for deployment metadata and TONE support.
+
